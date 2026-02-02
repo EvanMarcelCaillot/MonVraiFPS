@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1161983555542715041
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 6.1796
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 6.1796
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 6.1796
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.42
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.122221
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.948308
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.31735143
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -322.994
+      objectReference: {fileID: 0}
+    - target: {fileID: 2666963764661425874, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3335238529093192808, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_Name
+      value: target-large (1) Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 3335238529093192808, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3335238529093192808, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 204284212450814050}
+  m_SourcePrefab: {fileID: 100100000, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+--- !u!1 &4497147857709811401 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3335238529093192808, guid: 3d7b79f324aa13a41a07ff2dccdf5f4a, type: 3}
+  m_PrefabInstance: {fileID: 1161983555542715041}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &204284212450814050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4497147857709811401}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 510a922d62059c646896a24b256fca24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shot
+  projectilePrefab: {fileID: 0}
+  firePoint: {fileID: 0}
+  projectileSpeed: 20
+  muzzleFlashParticle: {fileID: 0}
+  muzzleFlashPrefab: {fileID: 0}
+  muzzleFlashDuration: 0.15
